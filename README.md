@@ -1,61 +1,153 @@
 <div align="center">
 
-# 🎯 CS2 & CS:GO Map Radar Dataset
+# CS2 & CS:GO Map Radar Dataset
 
-**High-resolution radar overview maps and precise spatial calibration metadata for Counter-Strike 2 & Counter-Strike: Global Offensive.**
+**Calibrated Radar Overview Maps and Spatial Transformation Metadata for Counter-Strike 2 & CS:GO**
 
-[![GitHub repo size](https://img.shields.io/github/repo-size/Anyqwer/mapname?style=for-the-badge&logo=github&color=blue)](https://github.com/Anyqwer/mapname)
-[![Maps Count](https://img.shields.io/badge/Maps-20%20Available-orange?style=for-the-badge&logo=counter-strike)](https://github.com/Anyqwer/mapname/tree/main/maps)
-[![Format](https://img.shields.io/badge/Format-PNG%20%2B%20JSON-success?style=for-the-badge)](https://github.com/Anyqwer/mapname)
-[![CDN Ready](https://img.shields.io/badge/CDN-jsDelivr%20Ready-ff5627?style=for-the-badge&logo=jsdelivr)](https://www.jsdelivr.com/)
-[![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)](LICENSE)
+[![Maps](https://img.shields.io/badge/Maps-20_Total-0969da?style=flat-square)](maps)
+[![Format](https://img.shields.io/badge/Format-PNG_%2B_JSON-2da44e?style=flat-square)](#)
+[![Engine](https://img.shields.io/badge/Game-CS2_%2F_CS:GO-1f2328?style=flat-square)](#)
+[![CDN](https://img.shields.io/badge/CDN-jsDelivr_Ready-ff5627?style=flat-square)](https://www.jsdelivr.com/)
+[![License](https://img.shields.io/badge/License-MIT-6e40c9?style=flat-square)](LICENSE)
 
-[**Explore Maps**](#-supported-maps-catalog) • [**Coordinate System**](#-coordinate-transformation-math) • [**Code Examples**](#-integration--code-examples) • [**CDN Usage**](#-cdn--direct-url-access) • [**Adding Maps**](#-how-to-add-new-maps)
+<br />
 
----
+[Overview](#overview) &bull;
+[Previews](#visual-previews) &bull;
+[Catalog](#map-catalog--specifications) &bull;
+[Coordinate Math](#coordinate-system--transformation-math) &bull;
+[Code Samples](#integration--code-samples) &bull;
+[CDN Usage](#cdn--direct-endpoints) &bull;
+[Contributing](#adding-new-maps)
+
+<br />
 
 </div>
 
-## 📖 Overview
+---
 
-This repository provides clean, production-ready **radar overview textures** (`radar.png`) alongside exact **coordinate calibration data** (`data.json`) for Counter-Strike 2 and CS:GO maps.
+## Visual Previews
 
-Whether you are building:
-- 🌐 **Web Radars** & Live spectator mini-maps
-- 📊 **Match Analytics & Heatmap Visualizers**
-- 🎥 **Stream HUD Overlays** (OBS / Browser Source)
-- 🎮 **2D Replay Viewers & Demo Parsers**
-- 🤖 **Discord Bots & Community Tools**
+### Active Duty & Competitive Highlights
 
-This repository serves as a lightweight, drop-in asset hub and static CDN.
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="maps/de_dust2/">
+        <img src="maps/de_dust2/radar.png" width="180" alt="de_dust2 radar preview" />
+      </a><br />
+      <b>Dust II</b><br />
+      <code>de_dust2</code><br />
+      <sub>1024 &times; 1024 &bull; Scale: 4.40</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="maps/de_mirage/">
+        <img src="maps/de_mirage/radar.png" width="180" alt="de_mirage radar preview" />
+      </a><br />
+      <b>Mirage</b><br />
+      <code>de_mirage</code><br />
+      <sub>1024 &times; 1024 &bull; Scale: 5.00</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="maps/de_inferno/">
+        <img src="maps/de_inferno/radar.png" width="180" alt="de_inferno radar preview" />
+      </a><br />
+      <b>Inferno</b><br />
+      <code>de_inferno</code><br />
+      <sub>1024 &times; 1024 &bull; Scale: 4.90</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="maps/de_nuke/">
+        <img src="maps/de_nuke/radar.png" width="180" alt="de_nuke radar preview" />
+      </a><br />
+      <b>Nuke</b><br />
+      <code>de_nuke</code><br />
+      <sub>1024 &times; 1024 &bull; Scale: 7.00</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Click to expand Community & High-Resolution (2048 &times; 2048) Previews</b></summary>
+<br />
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="maps/de_boulder/">
+        <img src="maps/de_boulder/radar.png" width="180" alt="de_boulder radar preview" />
+      </a><br />
+      <b>Boulder</b><br />
+      <code>de_boulder</code><br />
+      <sub>2048 &times; 2048 (HQ) &bull; Scale: 2.85</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="maps/cs_shelter/">
+        <img src="maps/cs_shelter/radar.png" width="180" alt="cs_shelter radar preview" />
+      </a><br />
+      <b>Shelter</b><br />
+      <code>cs_shelter</code><br />
+      <sub>2048 &times; 2048 (HQ) &bull; Scale: 3.31</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="maps/cs_office/">
+        <img src="maps/cs_office/radar.png" width="180" alt="cs_office radar preview" />
+      </a><br />
+      <b>Office</b><br />
+      <code>cs_office</code><br />
+      <sub>1024 &times; 1024 &bull; Scale: 4.10</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="maps/de_ancient/">
+        <img src="maps/de_ancient/radar.png" width="180" alt="de_ancient radar preview" />
+      </a><br />
+      <b>Ancient</b><br />
+      <code>de_ancient</code><br />
+      <sub>1024 &times; 1024 &bull; Scale: 5.00</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
-## 📁 Repository Structure
+## Overview
 
-Each map resides inside its own folder in `maps/`, identified by the official in-game map name:
+This repository hosts normalized minimap textures and exact world-to-radar transformation configurations for 20 Counter-Strike maps. It provides a standardized data layer for developers building external tools, visualization software, and spectator hubs.
+
+### Typical Use Cases
+- **Real-Time Web Radars:** Client/server spectator dashboards streaming live match state.
+- **2D Match Analysis:** Replay viewers, round timeline scrubbing, and grenade trajectory tracing.
+- **Analytics & Heatmaps:** High-density kill, death, smoke, and position density plots.
+- **Broadcast & Stream Overlays:** Custom OBS browser sources and HUD mini-maps.
+- **Bot Integrations:** Discord and Telegram match recap generators.
+
+---
+
+## Repository Structure
 
 ```text
 mapname/
 ├── maps/
 │   ├── cs_agency/
-│   │   ├── data.json     # World origin offset and scale factor
-│   │   └── radar.png     # Overhead radar image (1024x1024)
-│   ├── cs_office/
+│   │   ├── data.json       # Origin offset and scaling parameters
+│   │   └── radar.png       # Overview image (1024x1024)
+│   ├── cs_shelter/
 │   │   ├── data.json
-│   │   └── radar.png
+│   │   └── radar.png       # High-definition overview (2048x2048)
 │   ├── de_dust2/
 │   │   ├── data.json
 │   │   └── radar.png
 │   ├── de_mirage/
 │   │   ├── data.json
 │   │   └── radar.png
-│   └── ... (20 maps total)
+│   └── ...                 # 20 maps total
 ├── .gitattributes
 └── README.md
 ```
 
-### Schema of `data.json`
+### Data Schema (`data.json`)
 
 ```json
 {
@@ -65,122 +157,173 @@ mapname/
 }
 ```
 
-| Property | Type | Description |
+| Field | Type | Description |
 | :--- | :--- | :--- |
-| `x` | `number` | In-game world X coordinate corresponding to the top-left corner (`pos_x`). |
-| `y` | `number` | In-game world Y coordinate corresponding to the top-left corner (`pos_y`). |
-| `scale` | `number` | Source engine overview zoom/scale factor. |
-| `value` | `number` | *(Optional)* Vertical threshold / level height cutoff for multi-floor layouts (e.g. Vertigo). |
+| `x` | `number` | In-game world X coordinate aligned with the radar image top-left boundary (`pos_x`). |
+| `y` | `number` | In-game world Y coordinate aligned with the radar image top-left boundary (`pos_y`). |
+| `scale` | `number` | Source engine overview zoom factor (world units per 1024 image units). |
+| `value` | `number` | *(Optional)* Vertical Z elevation threshold separating floors on multi-tier maps. |
 
 ---
 
-## 🗺️ Supported Maps Catalog
+## Map Catalog & Specifications
 
-| Map ID | Display Name | Game Mode | Resolution | Origin (`x`, `y`) | Scale | Assets |
+The repository contains 20 maps categorized below. Click any map name to navigate to its assets.
+
+| Map Identifier | Friendly Name | Game Mode | Native Resolution | Origin $(X, Y)$ | Scale Factor | Direct Assets |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
-| `cs_agency` | Agency | Hostage Rescue | `1024 × 1024` | `(-2597.74, 2079.37)` | `4.1817` | [data](maps/cs_agency/data.json) • [radar](maps/cs_agency/radar.png) |
-| `cs_italy` | Italy | Hostage Rescue | `1024 × 1024` | `(-2647.00, 2592.00)` | `4.6000` | [data](maps/cs_italy/data.json) • [radar](maps/cs_italy/radar.png) |
-| `cs_office` | Office | Hostage Rescue | `1024 × 1024` | `(-1838.00, 1858.00)` | `4.1000` | [data](maps/cs_office/data.json) • [radar](maps/cs_office/radar.png) |
-| `cs_shelter` | Shelter | Hostage Rescue | `2048 × 2048` *(HQ)* | `(-3448.77, 3805.32)` | `3.3119` | [data](maps/cs_shelter/data.json) • [radar](maps/cs_shelter/radar.png) |
-| `de_ancient` | Ancient | Bomb Defusal *(Active Duty)* | `1024 × 1024` | `(-2953.00, 2164.00)` | `5.0000` | [data](maps/de_ancient/data.json) • [radar](maps/de_ancient/radar.png) |
-| `de_anubis` | Anubis | Bomb Defusal *(Active Duty)* | `1024 × 1024` | `(-2796.00, 3328.00)` | `5.2200` | [data](maps/de_anubis/data.json) • [radar](maps/de_anubis/radar.png) |
-| `de_boulder` | Boulder | Wingman / Defusal | `2048 × 2048` *(HQ)* | `(-3273.49, 2930.22)` | `2.8491` | [data](maps/de_boulder/data.json) • [radar](maps/de_boulder/radar.png) |
-| `de_cache` | Cache | Bomb Defusal | `1024 × 1024` | `(-2000.00, 3280.00)` | `5.5400` | [data](maps/de_cache/data.json) • [radar](maps/de_cache/radar.png) |
-| `de_debris` | Debris | Bomb Defusal *(Community)* | `2048 × 2048` *(HQ)* | `(-3015.24, 2919.24)` | `1.9446` | [data](maps/de_debris/data.json) • [radar](maps/de_debris/radar.png) |
-| `de_dust2` | Dust II | Bomb Defusal *(Active Duty)* | `1024 × 1024` | `(-2476.00, 3239.00)` | `4.4000` | [data](maps/de_dust2/data.json) • [radar](maps/de_dust2/radar.png) |
-| `de_eldorado` | Eldorado | Bomb Defusal *(Community)* | `2048 × 2048` *(HQ)* | `(-3548.68, 2571.18)` | `2.0656` | [data](maps/de_eldorado/data.json) • [radar](maps/de_eldorado/radar.png) |
-| `de_fachwerk` | Fachwerk | Bomb Defusal *(Community)* | `2048 × 2048` *(HQ)* | `(-2311.08, 2874.62)` | `2.5538` | [data](maps/de_fachwerk/data.json) • [radar](maps/de_fachwerk/radar.png) |
-| `de_inferno` | Inferno | Bomb Defusal *(Active Duty)* | `1024 × 1024` | `(-2087.00, 3870.00)` | `4.9000` | [data](maps/de_inferno/data.json) • [radar](maps/de_inferno/radar.png) |
-| `de_mirage` | Mirage | Bomb Defusal *(Active Duty)* | `1024 × 1024` | `(-3230.00, 1713.00)` | `5.0000` | [data](maps/de_mirage/data.json) • [radar](maps/de_mirage/radar.png) |
-| `de_nuke` | Nuke | Bomb Defusal *(Active Duty)* | `1024 × 1024` | `(-3453.00, 2887.00)` | `7.0000` | [data](maps/de_nuke/data.json) • [radar](maps/de_nuke/radar.png) |
-| `de_overpass` | Overpass | Bomb Defusal | `1024 × 1024` | `(-4831.00, 1781.00)` | `5.2000` | [data](maps/de_overpass/data.json) • [radar](maps/de_overpass/radar.png) |
-| `de_palacio` | Palacio | Bomb Defusal *(Community)* | `1024 × 1024` | `(-2443.31, 1896.15)` | `3.8676` | [data](maps/de_palacio/data.json) • [radar](maps/de_palacio/radar.png) |
-| `de_poseidon` | Poseidon | Bomb Defusal *(Community)* | `1024 × 1024` | `(-1046.39, 1166.39)` | `3.0125` | [data](maps/de_poseidon/data.json) • [radar](maps/de_poseidon/radar.png) |
-| `de_train` | Train | Bomb Defusal | `1024 × 1024` | `(-2308.00, 2078.00)` | `4.0821` | [data](maps/de_train/data.json) • [radar](maps/de_train/radar.png) |
-| `de_vertigo` | Vertigo | Bomb Defusal *(Active Duty)* | `1024 × 1024` | `(-3168.00, 1762.00)` | `4.0000` | [data](maps/de_vertigo/data.json) • [radar](maps/de_vertigo/radar.png) |
+| [`cs_agency`](maps/cs_agency/) | Agency | Hostage Rescue | 1024 &times; 1024 | `(-2597.74, 2079.37)` | `4.1817` | [JSON](maps/cs_agency/data.json) &bull; [PNG](maps/cs_agency/radar.png) |
+| [`cs_italy`](maps/cs_italy/) | Italy | Hostage Rescue | 1024 &times; 1024 | `(-2647.00, 2592.00)` | `4.6000` | [JSON](maps/cs_italy/data.json) &bull; [PNG](maps/cs_italy/radar.png) |
+| [`cs_office`](maps/cs_office/) | Office | Hostage Rescue | 1024 &times; 1024 | `(-1838.00, 1858.00)` | `4.1000` | [JSON](maps/cs_office/data.json) &bull; [PNG](maps/cs_office/radar.png) |
+| [`cs_shelter`](maps/cs_shelter/) | Shelter | Hostage Rescue | 2048 &times; 2048 | `(-3448.77, 3805.32)` | `3.3119` | [JSON](maps/cs_shelter/data.json) &bull; [PNG](maps/cs_shelter/radar.png) |
+| [`de_ancient`](maps/de_ancient/) | Ancient | Bomb Defusal | 1024 &times; 1024 | `(-2953.00, 2164.00)` | `5.0000` | [JSON](maps/de_ancient/data.json) &bull; [PNG](maps/de_ancient/radar.png) |
+| [`de_anubis`](maps/de_anubis/) | Anubis | Bomb Defusal | 1024 &times; 1024 | `(-2796.00, 3328.00)` | `5.2200` | [JSON](maps/de_anubis/data.json) &bull; [PNG](maps/de_anubis/radar.png) |
+| [`de_boulder`](maps/de_boulder/) | Boulder | Wingman / Defusal | 2048 &times; 2048 | `(-3273.49, 2930.22)` | `2.8491` | [JSON](maps/de_boulder/data.json) &bull; [PNG](maps/de_boulder/radar.png) |
+| [`de_cache`](maps/de_cache/) | Cache | Bomb Defusal | 1024 &times; 1024 | `(-2000.00, 3280.00)` | `5.5400` | [JSON](maps/de_cache/data.json) &bull; [PNG](maps/de_cache/radar.png) |
+| [`de_debris`](maps/de_debris/) | Debris | Bomb Defusal | 2048 &times; 2048 | `(-3015.24, 2919.24)` | `1.9446` | [JSON](maps/de_debris/data.json) &bull; [PNG](maps/de_debris/radar.png) |
+| [`de_dust2`](maps/de_dust2/) | Dust II | Bomb Defusal | 1024 &times; 1024 | `(-2476.00, 3239.00)` | `4.4000` | [JSON](maps/de_dust2/data.json) &bull; [PNG](maps/de_dust2/radar.png) |
+| [`de_eldorado`](maps/de_eldorado/) | Eldorado | Bomb Defusal | 2048 &times; 2048 | `(-3548.68, 2571.18)` | `2.0656` | [JSON](maps/de_eldorado/data.json) &bull; [PNG](maps/de_eldorado/radar.png) |
+| [`de_fachwerk`](maps/de_fachwerk/) | Fachwerk | Bomb Defusal | 2048 &times; 2048 | `(-2311.08, 2874.62)` | `2.5538` | [JSON](maps/de_fachwerk/data.json) &bull; [PNG](maps/de_fachwerk/radar.png) |
+| [`de_inferno`](maps/de_inferno/) | Inferno | Bomb Defusal | 1024 &times; 1024 | `(-2087.00, 3870.00)` | `4.9000` | [JSON](maps/de_inferno/data.json) &bull; [PNG](maps/de_inferno/radar.png) |
+| [`de_mirage`](maps/de_mirage/) | Mirage | Bomb Defusal | 1024 &times; 1024 | `(-3230.00, 1713.00)` | `5.0000` | [JSON](maps/de_mirage/data.json) &bull; [PNG](maps/de_mirage/radar.png) |
+| [`de_nuke`](maps/de_nuke/) | Nuke | Bomb Defusal | 1024 &times; 1024 | `(-3453.00, 2887.00)` | `7.0000` | [JSON](maps/de_nuke/data.json) &bull; [PNG](maps/de_nuke/radar.png) |
+| [`de_overpass`](maps/de_overpass/) | Overpass | Bomb Defusal | 1024 &times; 1024 | `(-4831.00, 1781.00)` | `5.2000` | [JSON](maps/de_overpass/data.json) &bull; [PNG](maps/de_overpass/radar.png) |
+| [`de_palacio`](maps/de_palacio/) | Palacio | Bomb Defusal | 1024 &times; 1024 | `(-2443.31, 1896.15)` | `3.8676` | [JSON](maps/de_palacio/data.json) &bull; [PNG](maps/de_palacio/radar.png) |
+| [`de_poseidon`](maps/de_poseidon/) | Poseidon | Bomb Defusal | 1024 &times; 1024 | `(-1046.39, 1166.39)` | `3.0125` | [JSON](maps/de_poseidon/data.json) &bull; [PNG](maps/de_poseidon/radar.png) |
+| [`de_train`](maps/de_train/) | Train | Bomb Defusal | 1024 &times; 1024 | `(-2308.00, 2078.00)` | `4.0821` | [JSON](maps/de_train/data.json) &bull; [PNG](maps/de_train/radar.png) |
+| [`de_vertigo`](maps/de_vertigo/) | Vertigo | Bomb Defusal | 1024 &times; 1024 | `(-3168.00, 1762.00)` | `4.0000` | [JSON](maps/de_vertigo/data.json) &bull; [PNG](maps/de_vertigo/radar.png) |
 
 ---
 
-## 📐 Coordinate Transformation Math
+## Coordinate System & Transformation Math
 
-In the Source Engine:
-- **World Space Coordinates:** $(X, Y, Z)$ measured in hammer units. $Y$ increases as you move North.
-- **Radar Screen Space:** $(0, 0)$ is top-left, and $Y$ increases going downwards (South).
-- **Scale Factor:** Represents how many in-game units correspond to a single pixel on a standard $1024 \times 1024$ radar overview.
+### Spatial Projection Model
 
-### 1. Normalized Coordinates $[0.0, 1.0]$
+```text
+               Source 2 World Coordinates (Hammer Units)
+                           +Y (North)
+                                ▲
+                                │       • Entity (world_x, world_y)
+                                │
+                 ───────────────┼───────────────► +X (East)
+                                │
+                                │
+                                
+                                │  Transformation Matrix
+                                ▼
+               Radar Viewport Coordinates (Canvas / Screen)
+        (0, 0) ────────────────────────────────► +U / +PixelX
+           │   ┌───────────────────────────────┐
+           │   │                               │
+           │   │            • (px, py)         │
+           │   │                               │
+           ▼   └───────────────────────────────┘
+       +V / +PixelY
+```
 
-To obtain normalized radar coordinates (ranging from $0.0$ to $1.0$, independent of container size):
+### 1. Normalized Space ($u, v \in [0.0, 1.0]$)
 
-$$\text{radar}_u = \frac{\text{entity}_x - \text{map}_x}{\text{map}_{\text{scale}} \times 1024}$$
+To map any in-game position $(x_{\text{world}}, y_{\text{world}})$ onto a normalized $0.0 \dots 1.0$ coordinate plane:
 
-$$\text{radar}_v = \frac{\text{map}_y - \text{entity}_y}{\text{map}_{\text{scale}} \times 1024}$$
+$$u = \frac{x_{\text{world}} - x_{\text{origin}}}{\text{scale} \times 1024}$$
 
-> [!NOTE]
-> The vertical axis is inverted (`map.y - entity.y`) because computer graphics coordinates have $(0, 0)$ at the top-left, while the Source engine world $Y$-axis points upwards.
+$$v = \frac{y_{\text{origin}} - y_{\text{world}}}{\text{scale} \times 1024}$$
 
-### 2. Screen / Canvas Pixel Coordinates
+> **Vertical Axis Inversion:**
+> The Source engine uses an upward-positive $Y$-axis (North is $+Y$), whereas 2D graphics systems position the origin at the top-left with a downward-positive $Y$-axis (South is $+Y$). As a result, the vertical delta is computed as $(y_{\text{origin}} - y_{\text{world}})$.
 
-If your radar is rendered inside a container or canvas of size $W \times H$:
+### 2. Viewport Pixel Mapping
 
-$$\text{pixel}_x = \text{radar}_u \times W$$
+Given a radar container, image element, or HTML5 canvas with dimensions $W \times H$:
 
-$$\text{pixel}_y = \text{radar}_v \times H$$
+$$\text{pixel}_x = u \times W$$
+
+$$\text{pixel}_y = v \times H$$
+
+<details>
+<summary><b>Multi-Floor Maps Note (e.g., Vertigo)</b></summary>
+<br />
+
+Certain maps contain vertical overlapping floors. For `de_vertigo`, `data.json` includes:
+
+```json
+{
+  "x": -3168,
+  "y": 1762,
+  "scale": 4.0,
+  "value": 11701
+}
+```
+
+The `value` field specifies the $Z$ threshold (elevation cutoff). When an entity's $Z$ coordinate is above this threshold, it belongs to the upper floor; when below, it resides on the lower level. This can be used to switch radar layers or fade out players on alternate floors.
+
+</details>
 
 ---
 
-## 💻 Integration & Code Examples
+## Integration & Code Samples
 
-### JavaScript / TypeScript
+<details open>
+<summary><b>TypeScript / JavaScript (ES6 Module)</b></summary>
+<br />
 
 ```typescript
-interface MapData {
+export interface MapCalibration {
   x: number;
   y: number;
   scale: number;
   value?: number;
 }
 
-interface WorldPoint {
+export interface Vector2 {
   x: number;
   y: number;
 }
 
-interface RadarPoint {
+export interface RadarCoords {
   u: number; // 0.0 .. 1.0
   v: number; // 0.0 .. 1.0
 }
 
 /**
- * Calculates normalized radar coordinates (0.0 to 1.0)
+ * Converts 3D/2D world coordinates to normalized radar coordinates (0 to 1).
  */
-export function getRadarPosition(mapData: MapData, entity: WorldPoint): RadarPoint {
-  if (!mapData || !entity) return { u: 0, v: 0 };
+export function worldToNormalizedRadar(
+  worldPos: Vector2,
+  mapData: MapCalibration
+): RadarCoords {
+  if (!worldPos || !mapData || mapData.scale === 0) {
+    return { u: 0, v: 0 };
+  }
 
-  const u = (entity.x - mapData.x) / mapData.scale / 1024;
-  const v = (mapData.y - entity.y) / mapData.scale / 1024;
+  const u = (worldPos.x - mapData.x) / (mapData.scale * 1024);
+  const v = (mapData.y - worldPos.y) / (mapData.scale * 1024);
 
   return { u, v };
 }
 
 /**
- * Converts normalized radar coordinates to absolute pixel positions
+ * Converts world coordinates directly to canvas pixel positions.
  */
-export function getRadarPixelPosition(
-  mapData: MapData,
-  entity: WorldPoint,
-  radarWidth: number,
-  radarHeight: number
-) {
-  const { u, v } = getRadarPosition(mapData, entity);
+export function worldToRadarPixel(
+  worldPos: Vector2,
+  mapData: MapCalibration,
+  canvasWidth: number,
+  canvasHeight: number
+): Vector2 {
+  const { u, v } = worldToNormalizedRadar(worldPos, mapData);
   return {
-    x: u * radarWidth,
-    y: v * radarHeight,
+    x: u * canvasWidth,
+    y: v * canvasHeight,
   };
 }
 ```
 
-### Python
+</details>
+
+<details>
+<summary><b>Python 3 (NumPy / Matplotlib / Pygame)</b></summary>
+<br />
 
 ```python
 import json
@@ -192,94 +335,130 @@ class MapCalibration:
     x: float
     y: float
     scale: float
+    value: float = 0.0
 
-def load_map_data(filepath: str) -> MapCalibration:
-    with open(filepath, 'r', encoding='utf-8') as f:
-        data = json.load(f)
-    return MapCalibration(x=data['x'], y=data['y'], scale=data['scale'])
+    @classmethod
+    def from_file(cls, path: str) -> "MapCalibration":
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return cls(
+            x=float(data["x"]),
+            y=float(data["y"]),
+            scale=float(data["scale"]),
+            value=float(data.get("value", 0.0)),
+        )
 
 def world_to_radar(
-    world_x: float, 
-    world_y: float, 
-    map_calib: MapCalibration, 
-    radar_size: int = 1024
+    world_x: float,
+    world_y: float,
+    calib: MapCalibration,
+    radar_width: int = 1024,
+    radar_height: int = 1024,
 ) -> Tuple[float, float]:
-    """Converts CS2 world coordinates (X, Y) to radar pixel coordinates."""
-    norm_x = (world_x - map_calib.x) / (map_calib.scale * 1024.0)
-    norm_y = (map_calib.y - world_y) / (map_calib.scale * 1024.0)
-    
-    pixel_x = norm_x * radar_size
-    pixel_y = norm_y * radar_size
-    return pixel_x, pixel_y
+    """Calculates radar pixel coordinates from world coordinates."""
+    norm_u = (world_x - calib.x) / (calib.scale * 1024.0)
+    norm_v = (calib.y - world_y) / (calib.scale * 1024.0)
 
-# Example usage for Dust II
-dust2 = load_map_data("maps/de_dust2/data.json")
-# Mid doors / suicide position example
-px, py = world_to_radar(-1400.0, 1600.0, dust2, radar_size=1024)
-print(f"Radar Pixel Coordinates: X={px:.1f}, Y={py:.1f}")
+    px = norm_u * radar_width
+    py = norm_v * radar_height
+    return px, py
+
+# Example execution
+if __name__ == "__main__":
+    d2 = MapCalibration.from_file("maps/de_dust2/data.json")
+    px, py = world_to_radar(-1400.0, 1600.0, d2)
+    print(f"Radar Pixel: ({px:.2f}, {py:.2f})")
 ```
 
-### C++ / ImGui
+</details>
+
+<details>
+<summary><b>C++ / Dear ImGui</b></summary>
+<br />
 
 ```cpp
-struct MapData {
+#include <imgui.h>
+
+struct MapCalibration {
     float x;
     float y;
     float scale;
+    float value;
 };
 
-struct ImVec2 { float x, y; };
+ImVec2 WorldToRadar(
+    const MapCalibration& map,
+    float worldX,
+    float worldY,
+    float radarWidth,
+    float radarHeight
+) {
+    if (map.scale <= 0.0f) return ImVec2(0.0f, 0.0f);
 
-ImVec2 WorldToRadar(const MapData& map, float entityX, float entityY, float radarWidth, float radarHeight) {
-    float normX = (entityX - map.x) / (map.scale * 1024.0f);
-    float normY = (map.y - entityY) / (map.scale * 1024.0f);
+    const float normU = (worldX - map.x) / (map.scale * 1024.0f);
+    const float normV = (map.y - worldY) / (map.scale * 1024.0f);
 
-    return ImVec2{ normX * radarWidth, normY * radarHeight };
+    return ImVec2(normU * radarWidth, normV * radarHeight);
 }
 ```
 
-### C# (.NET)
+</details>
+
+<details>
+<summary><b>C# (.NET 8 / WPF / Unity)</b></summary>
+<br />
 
 ```csharp
-public record MapData(double X, double Y, double Scale);
+using System.Text.Json.Serialization;
 
-public static class RadarHelper
+public sealed record MapCalibration(
+    [property: JsonPropertyName("x")] double X,
+    [property: JsonPropertyName("y")] double Y,
+    [property: JsonPropertyName("scale")] double Scale,
+    [property: JsonPropertyName("value")] double? Value
+);
+
+public static class RadarProjection
 {
-    public static (double PixelX, double PixelY) WorldToRadar(
-        MapData map, 
-        double worldX, 
-        double worldY, 
-        double radarWidth, 
-        double radarHeight)
+    public static (double X, double Y) WorldToRadarPixel(
+        MapCalibration calib,
+        double worldX,
+        double worldY,
+        double targetWidth,
+        double targetHeight)
     {
-        double normX = (worldX - map.X) / (map.Scale * 1024.0);
-        double normY = (map.Y - worldY) / (map.Scale * 1024.0);
+        double u = (worldX - calib.X) / (calib.Scale * 1024.0);
+        double v = (calib.Y - worldY) / (calib.Scale * 1024.0);
 
-        return (normX * radarWidth, normY * radarHeight);
+        return (u * targetWidth, v * targetHeight);
     }
 }
 ```
 
+</details>
+
 ---
 
-## ⚡ CDN & Direct URL Access
+## CDN & Direct Endpoints
 
-You can load these assets directly in your web applications using GitHub Raw or fast global CDNs:
+Assets can be fetched on demand without cloning the repository via high-speed Edge CDNs.
 
-### Via jsDelivr (Recommended)
+### jsDelivr CDN (Production Recommended)
+
 ```text
 # Radar image
 https://cdn.jsdelivr.net/gh/Anyqwer/mapname@main/maps/{map_name}/radar.png
 
-# Map calibration data
+# Metadata file
 https://cdn.jsdelivr.net/gh/Anyqwer/mapname@main/maps/{map_name}/data.json
 ```
 
-**Example:**
-- `https://cdn.jsdelivr.net/gh/Anyqwer/mapname@main/maps/de_dust2/radar.png`
-- `https://cdn.jsdelivr.net/gh/Anyqwer/mapname@main/maps/de_dust2/data.json`
+**Direct links:**
+- Image: `https://cdn.jsdelivr.net/gh/Anyqwer/mapname@main/maps/de_dust2/radar.png`
+- Metadata: `https://cdn.jsdelivr.net/gh/Anyqwer/mapname@main/maps/de_dust2/data.json`
 
-### Via GitHub Raw
+### GitHub Raw Endpoint
+
 ```text
 https://raw.githubusercontent.com/Anyqwer/mapname/main/maps/{map_name}/radar.png
 https://raw.githubusercontent.com/Anyqwer/mapname/main/maps/{map_name}/data.json
@@ -287,23 +466,23 @@ https://raw.githubusercontent.com/Anyqwer/mapname/main/maps/{map_name}/data.json
 
 ---
 
-## 🛠️ How to Add New Maps
+## Adding New Maps
 
-To add a new map to this repository:
+To integrate a new official, operation, or community map:
 
-1. **Extract the radar image:**
-   - Locate the map overview inside the CS2 VPK or Workshop archive.
-   - Convert the texture to a high quality `radar.png` (preferably 1024x1024 or 2048x2048).
-2. **Find the overview calibration values:**
-   - In CS2, overview metadata is defined in the map overview keyvalues file (usually `maps/<map_name>.txt`).
+1. **Extract Radar Texture:**
+   - Locate the map overview inside the CS2 game VPK (`pak01_dir.vpk`) under `panorama/images/overheadmaps/` or extract the overview image from the BSP/VPK.
+   - Save the image as `radar.png` with lossless compression (1024 &times; 1024 or 2048 &times; 2048).
+2. **Retrieve Overview Calibration:**
+   - Read the map overview text definitions (`maps/<map_name>.txt`).
    - Extract `pos_x`, `pos_y`, and `scale`.
-3. **Create the map directory:**
+3. **Store in Target Directory:**
    ```text
    maps/<map_name>/
-   ├── radar.png
-   └── data.json
+   ├── data.json
+   └── radar.png
    ```
-4. **Populate `data.json`:**
+4. **Format `data.json`:**
    ```json
    {
      "x": <pos_x>,
@@ -311,19 +490,11 @@ To add a new map to this repository:
      "scale": <scale>
    }
    ```
-5. **Test in-game alignment:**
-   - Spawn a bot or check a known landmark coordinate to confirm crosshair/player alignment.
+5. **Verify Precision:**
+   - Verify that landmarks match in-game player coordinates when mapped onto the texture.
 
 ---
 
-## 📜 Disclaimer & Legal
+## Legal Notice
 
-This repository is an open-source data and asset project. Counter-Strike, CS:GO, Counter-Strike 2, and their respective logos and map assets are trademarks or registered trademarks of **Valve Corporation**. All game content and materials belong to their respective owners.
-
----
-
-<div align="center">
-
-Made with ❤️ for the Counter-Strike development community.
-
-</div>
+This project is an open data and reference repository. Counter-Strike, CS:GO, Counter-Strike 2, and all related logos and assets are registered trademarks of **Valve Corporation**. All game assets and brand marks remain the property of Valve Corporation and their respective authors.
