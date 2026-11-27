@@ -1,6 +1,12 @@
 {
-	"x": -3015.2393,	
-	"y": 2919.2393,
-	"scale": 1.9445695,
-	
+  "display_name": "Debris",
+  "x": -3015.2393,
+  "y": 2919.2393,
+  "scale": 1.9445695,
+  "verticalsections": {
+    "default": {
+      "altitude_max": 16384.0,
+      "altitude_min": -16384.0
+    }
+  }
 }

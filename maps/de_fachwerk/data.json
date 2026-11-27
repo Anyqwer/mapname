@@ -1,6 +1,12 @@
 {
-	"x": -2311.0767,	
-	"y": 2874.6204,
-	"scale": 2.5537856,
-
+  "display_name": "Fachwerk",
+  "x": -2311.0767,
+  "y": 2874.6204,
+  "scale": 2.5537856,
+  "verticalsections": {
+    "default": {
+      "altitude_max": 16384.0,
+      "altitude_min": -16384.0
+    }
+  }
 }

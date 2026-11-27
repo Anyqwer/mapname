@@ -1,6 +1,12 @@
 {
-	"x": -3448.7712,	
-	"y": 3805.3228,
-	"scale": 3.311857,
-	
+  "display_name": "Shelter",
+  "x": -3448.7712,
+  "y": 3805.3228,
+  "scale": 3.311857,
+  "verticalsections": {
+    "default": {
+      "altitude_max": 16384.0,
+      "altitude_min": -16384.0
+    }
+  }
 }

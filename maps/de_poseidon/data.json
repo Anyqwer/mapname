@@ -1,5 +1,12 @@
 {
-	"x": -1046.3943,	
-	"y": 1166.3942,
-	"scale": 3.0124886
+  "display_name": "Poseidon",
+  "x": -1046.3943,
+  "y": 1166.3942,
+  "scale": 3.0124886,
+  "verticalsections": {
+    "default": {
+      "altitude_max": 16384.0,
+      "altitude_min": -16384.0
+    }
+  }
 }

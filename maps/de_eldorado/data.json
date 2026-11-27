@@ -1,6 +1,12 @@
 {
-	"x": -3548.6814,	
-	"y": 2571.1816,
-	"scale": 2.0656068,
-
+  "display_name": "El Dorado",
+  "x": -3548.6814,
+  "y": 2571.1816,
+  "scale": 2.0656068,
+  "verticalsections": {
+    "default": {
+      "altitude_max": 16384.0,
+      "altitude_min": -16384.0
+    }
+  }
 }

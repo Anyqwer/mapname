@@ -1,6 +1,29 @@
-﻿{
-    "x":  -1316,
-    "y":  1288,
-    "scale":  2.539062,
-    "value":  -5
+{
+  "display_name": "Baggage",
+  "x": -1316,
+  "y": 1288,
+  "scale": 2.539062,
+  "value": -5,
+  "rotate": 1.0,
+  "zoom": 1.3,
+  "spawns": {
+    "ct": {
+      "x": 0.51,
+      "y": 0.82
+    },
+    "t": {
+      "x": 0.51,
+      "y": 0.29
+    }
+  },
+  "verticalsections": {
+    "default": {
+      "altitude_max": 10000.0,
+      "altitude_min": -5.0
+    },
+    "lower": {
+      "altitude_max": -5.0,
+      "altitude_min": -10000.0
+    }
+  }
 }

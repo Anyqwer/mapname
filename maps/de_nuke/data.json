@@ -1,5 +1,36 @@
 {
-	"x": -3453,
-	"y": 2887,
-	"scale": 7 
+  "display_name": "Nuke",
+  "x": -3453,
+  "y": 2887,
+  "scale": 7,
+  "spawns": {
+    "ct": {
+      "x": 0.82,
+      "y": 0.45
+    },
+    "t": {
+      "x": 0.19,
+      "y": 0.54
+    }
+  },
+  "bombsites": {
+    "a": {
+      "x": 0.58,
+      "y": 0.48
+    },
+    "b": {
+      "x": 0.58,
+      "y": 0.58
+    }
+  },
+  "verticalsections": {
+    "default": {
+      "altitude_max": 10000.0,
+      "altitude_min": -495.0
+    },
+    "lower": {
+      "altitude_max": -495.0,
+      "altitude_min": -10000.0
+    }
+  }
 }

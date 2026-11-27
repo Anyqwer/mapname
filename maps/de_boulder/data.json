@@ -1,6 +1,16 @@
 {
-	"x": -3273.4917,	
-	"y": 2930.2207,
-	"scale": 2.8491137,
-	
+  "display_name": "Boulder",
+  "x": -3273.4917,
+  "y": 2930.2207,
+  "scale": 2.8491137,
+  "verticalsections": {
+    "default": {
+      "altitude_max": 16384.0,
+      "altitude_min": 62.757324
+    },
+    "higher1": {
+      "altitude_max": 62.757324,
+      "altitude_min": -16384.0
+    }
+  }
 }
